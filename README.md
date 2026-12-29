@@ -1,3 +1,5 @@
+Last updated: 2026-12-19
+
 # مكتبة llm_confidence للغة APL
 
 مكتبة llm_confidence للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `llm_confidence`.
